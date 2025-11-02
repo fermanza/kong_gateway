@@ -1,0 +1,18 @@
+GET htttps://api.github.com/users/redhwannacerf.gists
+Accept: Application/json
+###
+
+# Hello-services
+GET http://localhost:8002
+Accept: application/json
+###
+
+# Kong Admin
+GETP http://localhost:8081/services
+Accept: application/json
+####
+
+#Kong
+GET http://localhost:8000/Hello
+Accept: application/json
+####

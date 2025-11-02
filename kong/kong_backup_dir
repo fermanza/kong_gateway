@@ -1,0 +1,42 @@
+_format_version: "2.1"
+
+services:
+  - name: corgi-service
+    url: http://backend:8002
+
+routes:
+  - name: corgi-cola
+    paths:
+      - /corgis/cola
+    strip_path: false
+    service: corgi-service
+
+  - name: corgi-color
+    paths:
+      - /corgis/color
+    strip_path: false
+    service: corgi-service
+
+  - name: corgi-sexo
+    paths:
+      - /corgis/sexo
+    strip_path: false
+    service: corgi-service
+
+  - name: corgi-docs
+    paths:
+      - /docs
+    strip_path: false
+    service: corgi-service
+
+  - name: corgi-redoc
+    paths:
+      - /redoc
+    strip_path: false
+    service: corgi-service
+
+  - name: corgi-openapi
+    paths:
+      - /openapi.json
+    strip_path: false
+    service: corgi-service

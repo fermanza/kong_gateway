@@ -1,0 +1,15 @@
+_format_version: "3.0"
+services:
+  - name: corgi-api
+    url: http://backend:8002
+    routes:
+      - name: corgi-route
+        paths:
+          - /corgis_format_version: "3.0"
+services:
+  - name: corgi-api
+    url: http://backend:8002
+    routes:
+      - name: corgi-route
+        paths:
+          - /corgis
